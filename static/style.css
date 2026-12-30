@@ -1,4 +1,4 @@
-:root { --g: #1fd630; --gd: #11a51f; --bg: #fff; --fg: #18201a; --mut: #667; --line: #e3e7e4; --err: #c62828; font: 14px/1.45 system-ui, -apple-system, "Noto Sans KR", sans-serif; color-scheme: light dark; }
+:root { --g: #6af5b0; --gd: #3fd896; --bg: #fff; --fg: #18201a; --mut: #667; --line: #e3e7e4; --err: #c62828; font: 14px/1.45 system-ui, -apple-system, "Noto Sans KR", sans-serif; color-scheme: light dark; }
 @media (prefers-color-scheme: dark) { :root { --bg: #141815; --fg: #e9efe9; --mut: #9aa39b; --line: #2b322c; } }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); }
@@ -9,7 +9,7 @@ header img { width: 28px; height: 28px; border-radius: 7px; }
 h1 { font-size: 17px; margin: 0; flex: 1; }
 input, textarea { width: 100%; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: inherit; font: inherit; }
 button, .button { padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: inherit; font: inherit; cursor: pointer; text-align: center; text-decoration: none; flex: 1; }
-button.primary { background: var(--g); border-color: var(--g); color: #062b0a; font-weight: 700; }
+button.primary { background: var(--g); border-color: var(--g); color: #0b2119; font-weight: 700; }
 button.primary:hover { background: var(--gd); }
 button.danger { border-color: var(--err); color: var(--err); }
 button.small { padding: 4px 8px; flex: 0; font-size: 12px; }

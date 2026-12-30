@@ -1,0 +1,23 @@
+{
+  "name": "ieum-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "IEUM Wallet: 양자내성(ieum1, ML-DSA-44) 크롬 확장 지갑과 사이트 연결(window.ieum)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.js",
+    "zip": "node scripts/build.mjs --zip"
+  },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/c4ei/ieum-extension.git" },
+  "dependencies": {
+    "@noble/hashes": "1.8.0",
+    "@noble/post-quantum": "0.7.1",
+    "@scure/bip39": "1.6.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  },
+  "engines": { "node": ">=20" }
+}

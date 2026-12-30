@@ -1,0 +1,4 @@
+{
+  "name": { "message": "IEUM Wallet" },
+  "description": { "message": "Post-quantum (ML-DSA-44) wallet for IEUM Chain: create ieum1 accounts, send IEUM and approve site transactions." }
+}

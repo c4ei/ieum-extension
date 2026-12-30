@@ -1,0 +1,23 @@
+name: ci
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npm run zip
+      - uses: actions/upload-artifact@v4
+        with: { name: ieum-extension, path: 'ieum-extension-*.zip' }
+      - if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "$GITHUB_REF_NAME" ieum-extension-*.zip --title "$GITHUB_REF_NAME" --notes "Chrome Web Store upload package"

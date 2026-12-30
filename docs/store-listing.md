@@ -14,7 +14,7 @@ IEUM 체인용 암호화폐 지갑: ieum1 계정 관리, IEUM 송금, 사용자�
 ## 권한 사유(Permission justification)
 - `storage`: 암호화된 지갑(복구 문구 암호문)과 연결된 사이트 목록을 브라우저에 저장하고, 열린 동안의 상태를 세션 저장소에 둡니다.
 - 호스트 `https://irpc.aah.name/*`: IEUM 체인 RPC로 잔액 조회·거래 전송.
-- 콘텐츠 스크립트 `https://*/*`, `http://localhost/*`, `http://127.0.0.1/*`: 웹사이트(dApp)가 `window.ieum`으로 연결·거래 승인을 요청할 수 있게 합니다. 페이지 내용을 읽거나 바꾸지 않으며, 사용자가 승인 창에서 허락한 요청만 처리합니다. (MetaMask 등 지갑과 같은 방식)
+- 콘텐츠 스크립트 `https://iem.aah.name/*`, `https://aah.name/*`, `https://*.aah.name/*`, `http://localhost/*`, `http://127.0.0.1/*`: 이음 서비스 사이트(안전거래·공증 등)가 `window.ieum`으로 연결·거래 승인을 요청할 수 있게 합니다. 페이지 내용을 읽거나 바꾸지 않으며, 사용자가 승인 창에서 허락한 요청만 처리합니다. localhost는 개발자가 자기 dApp을 시험할 때 씁니다.
 
 ## 원격 코드
 사용하지 않음(No). 모든 코드는 패키지 안에 번들되어 있습니다.

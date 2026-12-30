@@ -1,6 +1,6 @@
 {
   "name": "ieum-extension",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "IEUM Wallet: 양자내성(ieum1, ML-DSA-44) 크롬 확장 지갑과 사이트 연결(window.ieum)",

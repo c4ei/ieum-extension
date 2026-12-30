@@ -16,7 +16,7 @@ npm ci && npm test && npm run build
 
 ## 사이트에서 쓰기 (`window.ieum`)
 
-EIP-1193 모양입니다. 메타마스크와 겹치지 않도록 `window.ethereum`이 아니라 `window.ieum`을 씁니다.
+EIP-1193 모양입니다. 0.1.2부터 `aah.name`(하위 도메인 포함)과 `localhost`에서만 제공합니다. 다른 사이트는 다음 버전에서 사이트별 허용으로 추가할 예정입니다. 메타마스크와 겹치지 않도록 `window.ethereum`이 아니라 `window.ieum`을 씁니다.
 
 ```js
 if (!window.ieum) location.href = 'https://github.com/c4ei/ieum-extension';
